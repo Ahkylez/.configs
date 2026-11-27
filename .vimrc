@@ -1,0 +1,24 @@
+" Isaic Cruses .vimrc started on Nov 2026
+
+set number
+set relativenumber
+set textwidth=80  
+
+" Leader
+"" prefixes keypress for mapping
+let mapleader = ","
+let maplocalleader = "\\"
+
+" Mappings
+
+"" Moving Lines up and down. 
+nnoremap <leader>- ddp
+nnoremap <leader>_ ddkP
+
+"" Quickly open vimrc and update 
+nnoremap <leader>ev :vsplit $MYVIMRC<cr>
+nnoremap <leader>sv :source $MYVIMRC<cr>
+
+"" Make word uppercase
+nnoremap <leader><c-u> viwU<esc>
+
