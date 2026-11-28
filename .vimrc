@@ -1,4 +1,4 @@
-" Isaic Cruses .vimrc started on Nov 2026
+" Isaic Cruse's .vimrc started on Nov 2026
 
 set number
 set relativenumber
@@ -21,4 +21,10 @@ nnoremap <leader>sv :source $MYVIMRC<cr>
 
 "" Make word uppercase
 nnoremap <leader><c-u> viwU<esc>
+
+
+"" Abbreviations
+iabbrev @@ isaiccruse28@gmail.com
+iabbrev sig Isaic Cruse
+
 
