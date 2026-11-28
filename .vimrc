@@ -1,5 +1,6 @@
 " Isaic Cruse's .vimrc started on Nov 2026
 
+set clipboard=unnamed,unnamedplus
 set number
 set relativenumber
 set textwidth=80  
@@ -28,6 +29,17 @@ nnoremap <leader>' viw<esc>a'<esc>bi'<esc>lel
 
 "" Visual mode qoutes
 vnoremap <leader>" <esc>`<i"<esc>`>2li"<esc>
+
+"" Quickly go to normal mode
+inoremap jk <esc>
+inoremap <esc> <nop>
+inoremap <Up> <Nop>
+inoremap <Down> <Nop>
+inoremap <Left> <Nop>
+inoremap <Right> <Nop>
+
+"" Copy all
+nnoremap <leader>ca maggvGy`a
 
 
 " Abbreviations
