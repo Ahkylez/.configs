@@ -22,8 +22,15 @@ nnoremap <leader>sv :source $MYVIMRC<cr>
 "" Make word uppercase
 nnoremap <leader><c-u> viwU<esc>
 
+"" Surround the word with qoutes
+nnoremap <leader>" viw<esc>a"<esc>bi"<esc>lel
+nnoremap <leader>' viw<esc>a'<esc>bi'<esc>lel
 
-"" Abbreviations
+"" Visual mode qoutes
+vnoremap <leader>" <esc>`<i"<esc>`>2li"<esc>
+
+
+" Abbreviations
 iabbrev @@ isaiccruse28@gmail.com
 iabbrev sig Isaic Cruse
 
