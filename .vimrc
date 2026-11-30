@@ -1,7 +1,16 @@
 " Isaic Cruse's .vimrc started on Nov 2026
+
+"" Defualt vim values, reccomended from :help defualts
+unlet! skip_defaults_vim
+source $VIMRUNTIME/defaults.vim
+
+"" Basic customizations
+
 set clipboard=unnamed,unnamedplus
 set number
 set relativenumber
+
+
 
 " Leader
 "" prefixes keypress for mapping
@@ -52,5 +61,10 @@ autocmd BufNewFile,BufRead *.md setlocal nonumber
 autocmd BufNewFile,BufRead *.md setlocal norelativenumber 
 autocmd BufNewFile,BufRead *.md setlocal spell 
 
-
+" Boilerplate 
 autocmd BufNewFile *.html :0read ~/Documents/Boilerplate/standard.html 
+autocmd BufNewFile *.tex :0read ~/Documents/Boilerplate/standard.tex
+
+
+autocmd FileType python :iabbrev <buffer> iff if:<left>
+autocmd FileType plaintex :inoreabbrev <buffer> mk $$<Left>
