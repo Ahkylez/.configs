@@ -53,3 +53,4 @@ autocmd BufNewFile,BufRead *.md setlocal norelativenumber
 autocmd BufNewFile,BufRead *.md setlocal spell 
 
 
+autocmd BufNewFile *.html :0read ~/Documents/Boilerplate/standard.html 
