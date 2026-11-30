@@ -1,9 +1,7 @@
 " Isaic Cruse's .vimrc started on Nov 2026
-
 set clipboard=unnamed,unnamedplus
 set number
 set relativenumber
-set textwidth=80  
 
 " Leader
 "" prefixes keypress for mapping
@@ -45,5 +43,13 @@ nnoremap <leader>ca maggvGy`a
 " Abbreviations
 iabbrev @@ isaiccruse28@gmail.com
 iabbrev sig Isaic Cruse
+
+"" Autocommands
+
+" Making md files useable.
+autocmd BufNewFile,BufRead *.md setlocal textwidth=80
+autocmd BufNewFile,BufRead *.md setlocal nonumber 
+autocmd BufNewFile,BufRead *.md setlocal norelativenumber 
+autocmd BufNewFile,BufRead *.md setlocal spell 
 
 
