@@ -55,15 +55,27 @@ iabbrev sig Isaic Cruse
 
 "" Autocommands
 
-" Making md files useable.
-autocmd BufNewFile,BufRead *.md setlocal textwidth=80
-autocmd BufNewFile,BufRead *.md setlocal nonumber 
-autocmd BufNewFile,BufRead *.md setlocal norelativenumber 
-autocmd BufNewFile,BufRead *.md setlocal spell 
+augroup filetype_md
+	autocmd!
+	autocmd BufNewFile,BufRead *.md setlocal textwidth=80
+	autocmd BufNewFile,BufRead *.md setlocal nonumber 
+	autocmd BufNewFile,BufRead *.md setlocal norelativenumber 
+	autocmd BufNewFile,BufRead *.md setlocal spell 
+augroup END
 
-" Boilerplate 
-autocmd BufNewFile *.html :0read ~/Documents/Boilerplate/standard.html 
-autocmd BufNewFile *.tex :0read ~/Documents/Boilerplate/standard.tex
+augroup gitcommit
+	autocmd!
+	autocmd FileType gitcommit setlocal spell 
+augroup END
+
+augroup boilerplate
+	autocmd!
+	autocmd BufNewFile *.html :0read ~/Documents/Boilerplate/standard.html 
+	autocmd BufNewFile *.tex :0read ~/Documents/Boilerplate/standard.tex
+augroup END
+
+
+
 
 
 autocmd FileType python :iabbrev <buffer> iff if:<left>
