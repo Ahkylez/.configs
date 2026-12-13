@@ -52,6 +52,7 @@ nnoremap <leader>ca maggvGy`a
 " Abbreviations
 iabbrev @@ isaiccruse28@gmail.com
 iabbrev sig Isaic Cruse
+iabbrev today@ <C-R>=strftime("%Y-%m-%d")<CR>
 
 "" Autocommands
 
@@ -61,6 +62,15 @@ augroup filetype_md
 	autocmd BufNewFile,BufRead *.md setlocal nonumber 
 	autocmd BufNewFile,BufRead *.md setlocal norelativenumber 
 	autocmd BufNewFile,BufRead *.md setlocal spell 
+augroup END
+
+
+"" C setup following Timothy Unkerts tutorials on YT
+augroup filetype_c
+  	autocmd!
+  	autocmd Filetype c setlocal tabstop=4 shiftwidth=4 softtabstop=4 autoindent smartindent expandtab 
+	autocmd Filetype c nnoremap <buffer> <Leader>cc :setlocal colorcolumn=80<CR> 
+	autocmd Filetype c nnoremap <buffer> <Leader>ncc :setlocal colorcolumn=-80<CR> 
 augroup END
 
 augroup gitcommit
@@ -73,7 +83,6 @@ augroup boilerplate
 	autocmd BufNewFile *.html :0read ~/Documents/Boilerplate/standard.html 
 	autocmd BufNewFile *.tex :0read ~/Documents/Boilerplate/standard.tex
 augroup END
-
 
 
 
